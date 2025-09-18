@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { Command, Menu } from "lucide-react";
+import { Code, Menu } from "lucide-react";
 import { Button } from "./ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "./ui/sheet";
 
@@ -40,9 +40,9 @@ const Navigation = () => {
   };
 
   const navItems = [
-    { name: "Features", href: "#features", onClick: () => scrollToSection('features') },
-    { name: "Prices", href: "#pricing", onClick: () => scrollToSection('pricing') },
-    { name: "Testimonials", href: "#testimonials", onClick: () => scrollToSection('testimonials') },
+    { name: "Skills", href: "#skills", onClick: () => scrollToSection('skills') },
+    { name: "Experience", href: "#experience", onClick: () => scrollToSection('experience') },
+    { name: "Projects", href: "#projects", onClick: () => scrollToSection('projects') },
   ];
 
   return (
@@ -56,8 +56,8 @@ const Navigation = () => {
       <div className="mx-auto h-full px-6">
         <nav className="flex items-center justify-between h-full">
           <div className="flex items-center gap-2">
-            <Command className="w-5 h-5 text-primary" />
-            <span className="font-bold text-base">CryptoTrade</span>
+            <Code className="w-5 h-5 text-primary" />
+            <span className="font-bold text-base">Sarthak Tiwari</span>
           </div>
 
           {/* Desktop Navigation */}
@@ -78,11 +78,11 @@ const Navigation = () => {
               </a>
             ))}
             <Button 
-              onClick={() => scrollToSection('cta')}
+              onClick={() => window.open('mailto:sarthakt556@gmail.com', '_blank')}
               size="sm"
               className="button-gradient"
             >
-              Start Trading
+              Contact Me
             </Button>
           </div>
 
@@ -115,11 +115,11 @@ const Navigation = () => {
                   <Button 
                     onClick={() => {
                       setIsMobileMenuOpen(false);
-                      scrollToSection('cta');
+                      window.open('mailto:sarthakt556@gmail.com', '_blank');
                     }}
                     className="button-gradient mt-4"
                   >
-                    Start Trading
+                    Contact Me
                   </Button>
                 </div>
               </SheetContent>

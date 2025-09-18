@@ -1,4 +1,4 @@
-import { Github, Twitter } from "lucide-react";
+import { Github, Linkedin, Mail } from "lucide-react";
 import { Button } from "./ui/button";
 
 const Footer = () => {
@@ -8,63 +8,82 @@ const Footer = () => {
         <div className="glass glass-hover rounded-xl p-8">
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
             <div className="space-y-4">
-              <h3 className="font-medium text-lg">CryptoTrade</h3>
+              <h3 className="font-medium text-lg">Sarthak Tiwari</h3>
               <p className="text-sm text-muted-foreground">
-                Empowering traders with advanced crypto trading solutions.
+                Full-stack developer specializing in MERN stack with a passion for building innovative solutions.
               </p>
               <div className="flex space-x-4">
-                <Button variant="ghost" size="icon">
-                  <Twitter className="w-4 h-4" />
+                <Button variant="ghost" size="icon" asChild>
+                  <a href="https://www.linkedin.com/in/sarthak-tiwari-492b59221/" target="_blank" rel="noopener noreferrer">
+                    <Linkedin className="w-4 h-4" />
+                  </a>
                 </Button>
-                <Button variant="ghost" size="icon">
-                  <Github className="w-4 h-4" />
+                <Button variant="ghost" size="icon" asChild>
+                  <a href="https://github.com/sarthakAlle" target="_blank" rel="noopener noreferrer">
+                    <Github className="w-4 h-4" />
+                  </a>
+                </Button>
+                <Button variant="ghost" size="icon" asChild>
+                  <a href="mailto:sarthakt556@gmail.com">
+                    <Mail className="w-4 h-4" />
+                  </a>
                 </Button>
               </div>
             </div>
 
             <div className="space-y-4">
-              <h4 className="font-medium">Trading</h4>
+              <h4 className="font-medium">Navigation</h4>
               <ul className="space-y-2">
                 <li>
-                  <a href="#features" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                    Markets
+                  <a href="#skills" className="text-sm text-muted-foreground hover:text-primary transition-colors">
+                    Skills
                   </a>
                 </li>
                 <li>
-                  <a href="#pricing" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                    Trading Fees
+                  <a href="#experience" className="text-sm text-muted-foreground hover:text-primary transition-colors">
+                    Experience
+                  </a>
+                </li>
+                <li>
+                  <a href="#projects" className="text-sm text-muted-foreground hover:text-primary transition-colors">
+                    Projects
                   </a>
                 </li>
               </ul>
             </div>
 
             <div className="space-y-4">
-              <h4 className="font-medium">Resources</h4>
+              <h4 className="font-medium">Profiles</h4>
               <ul className="space-y-2">
                 <li>
-                  <a href="#" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                    Trading Guide
+                  <a href="https://www.hackerrank.com/profile/sar_tiwari20" target="_blank" rel="noopener noreferrer" className="text-sm text-muted-foreground hover:text-primary transition-colors">
+                    HackerRank
                   </a>
                 </li>
                 <li>
-                  <a href="#" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                    Market Analysis
+                  <a href="https://auth.geeksforgeeks.org/user/sartiwari20" target="_blank" rel="noopener noreferrer" className="text-sm text-muted-foreground hover:text-primary transition-colors">
+                    GeeksforGeeks
                   </a>
                 </li>
               </ul>
             </div>
 
             <div className="space-y-4">
-              <h4 className="font-medium">Legal</h4>
+              <h4 className="font-medium">Education</h4>
               <ul className="space-y-2">
                 <li>
-                  <a href="#" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                    Privacy Policy
-                  </a>
+                  <span className="text-sm text-muted-foreground">
+                    B.Tech IT (8.23 CGPA)
+                  </span>
                 </li>
                 <li>
-                  <a href="#" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                    Terms of Service
+                  <span className="text-sm text-muted-foreground">
+                    Jabalpur Engineering College
+                  </span>
+                </li>
+                <li>
+                  <a href="mailto:sarthakt556@gmail.com" className="text-sm text-muted-foreground hover:text-primary transition-colors">
+                    sarthakt556@gmail.com
                   </a>
                 </li>
               </ul>
@@ -73,7 +92,7 @@ const Footer = () => {
 
           <div className="mt-8 pt-8 border-t border-white/10">
             <p className="text-sm text-muted-foreground text-center">
-              © {new Date().getFullYear()} Rezaul Arif. All rights reserved.
+              © {new Date().getFullYear()} Sarthak Tiwari. All rights reserved.
             </p>
           </div>
         </div>
