@@ -79,7 +79,7 @@ const Index = () => {
           </motion.div>
         </div>
 
-        <motion.div
+        {/* <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.6 }}
@@ -89,11 +89,11 @@ const Index = () => {
             <div className="bg-gradient-to-br from-primary/20 to-accent/20 p-8 md:p-12 text-center">
               <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                 <div>
-                  <h3 className="text-2xl font-bold text-white mb-2">5+</h3>
+                  <h3 className="text-2xl font-bold text-white mb-2">2+</h3>
                   <p className="text-gray-300">Years Experience</p>
                 </div>
                 <div>
-                  <h3 className="text-2xl font-bold text-white mb-2">15+</h3>
+                  <h3 className="text-2xl font-bold text-white mb-2">5+</h3>
                   <p className="text-gray-300">Projects Completed</p>
                 </div>
                 <div>
@@ -103,7 +103,7 @@ const Index = () => {
               </div>
             </div>
           </div>
-        </motion.div>
+        </motion.div> */}
       </motion.section>
 
       {/* Skills Section */}
@@ -150,7 +150,7 @@ const Index = () => {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button size="lg" className="button-gradient" asChild>
-              <a href="mailto:sarthakt556@gmail.com">
+              <a href="https://mail.google.com/mail/?view=cm&fs=1&to=sarthakt556@gmail.com" target='blank'>
                 Get In Touch
                 <Mail className="ml-2 w-4 h-4" />
               </a>

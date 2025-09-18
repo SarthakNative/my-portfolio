@@ -47,11 +47,10 @@ const Navigation = () => {
 
   return (
     <header
-      className={`fixed top-3.5 left-1/2 -translate-x-1/2 z-50 transition-all duration-300 rounded-full ${
-        isScrolled 
-          ? "h-14 bg-[#1B1B1B]/40 backdrop-blur-xl border border-white/10 scale-95 w-[90%] max-w-2xl" 
-          : "h-14 bg-[#1B1B1B] w-[95%] max-w-3xl"
-      }`}
+      className={`fixed top-3.5 left-1/2 -translate-x-1/2 z-50 transition-all duration-300 rounded-full ${isScrolled
+        ? "h-14 bg-[#1B1B1B]/40 backdrop-blur-xl border border-white/10 scale-95 w-[90%] max-w-2xl"
+        : "h-14 bg-[#1B1B1B] w-[95%] max-w-3xl"
+        }`}
     >
       <div className="mx-auto h-full px-6">
         <nav className="flex items-center justify-between h-full">
@@ -77,13 +76,19 @@ const Navigation = () => {
                 {item.name}
               </a>
             ))}
-            <Button 
-              onClick={() => window.open('mailto:sarthakt556@gmail.com', '_blank')}
+            <Button
+              onClick={() =>
+                window.open(
+                  "https://mail.google.com/mail/?view=cm&fs=1&to=sarthakt556@gmail.com",
+                  "_blank"
+                )
+              }
               size="sm"
               className="button-gradient"
             >
               Contact Me
             </Button>
+
           </div>
 
           {/* Mobile Navigation */}
@@ -112,11 +117,13 @@ const Navigation = () => {
                       {item.name}
                     </a>
                   ))}
-                  <Button 
-                    onClick={() => {
-                      setIsMobileMenuOpen(false);
-                      window.open('mailto:sarthakt556@gmail.com', '_blank');
-                    }}
+                  <Button
+                    onClick={() =>
+                      window.open(
+                        "https://mail.google.com/mail/?view=cm&fs=1&to=sarthakt556@gmail.com",
+                        "_blank"
+                      )
+                    }
                     className="button-gradient mt-4"
                   >
                     Contact Me

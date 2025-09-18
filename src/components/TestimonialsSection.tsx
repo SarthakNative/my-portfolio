@@ -6,40 +6,40 @@ import { Card } from "./ui/card";
 
 const testimonials = [
   {
-    name: "Michael Chen",
-    role: "Professional Trader",
+    name: "Nikhil Patel",
+    role: "UI UX designer at pabbly",
     image: "https://avatars.githubusercontent.com/u/1234567?v=4",
-    content: "The real-time market data and advanced trading features have significantly improved my trading performance. The platform's security measures give me peace of mind."
+    content: "Sarthak is always helpful for providing assistance to juniors and makes things work smoothly with design team."
   },
   {
-    name: "Sarah Johnson",
-    role: "Crypto Fund Manager",
+    name: "Aditya Srivastava",
+    role: "MERN developer at pabbly",
     image: "https://avatars.githubusercontent.com/u/2345678?v=4",
-    content: "CryptoTrade's institutional-grade tools have transformed our trading strategy. The API integration and automated features have saved us countless hours."
+    content: "Working with sarthak is fun, he's ready to adapt and learn."
   },
   {
-    name: "David Wilson",
-    role: "Early Crypto Investor",
+    name: "Yash Barman",
+    role: "Ex-ROR developer at Kreeti Technologies",
     image: "https://avatars.githubusercontent.com/u/3456789?v=4",
-    content: "The customer support is exceptional, and the platform's intuitive design made getting started with crypto trading seamless. A game-changer for both beginners and pros."
+    content: "Sarthak is my college friend and we got placed in the same company at campus, i worked along with him remotely, it was fun."
   },
   {
-    name: "Emily Zhang",
-    role: "DeFi Developer",
+    name: "Ajinkya Vidhwans",
+    role: "PHP developer at Hummingbird web solutions",
     image: "https://avatars.githubusercontent.com/u/4567890?v=4",
-    content: "We've seen remarkable improvements in our trading efficiency since switching to CryptoTrade. The smart order routing and liquidity aggregation are particularly impressive."
+    content: "Sarthak has a good grasping power and makes the work environment around himself good."
   },
   {
-    name: "James Rodriguez",
-    role: "Crypto Security Expert",
+    name: "Ritik Jain",
+    role: "Ex Intern at Reak Infotech",
     image: "https://avatars.githubusercontent.com/u/5678901?v=4",
-    content: "The security features are robust and the regular updates keep us ahead of emerging threats. It's exactly what the crypto industry needed."
+    content: "Sarthak is respectful to juniors and interns."
   },
   {
-    name: "Lisa Thompson",
-    role: "Portfolio Manager",
+    name: "Ankit Mandli",
+    role: "Design Team lead at Pabbly",
     image: "https://avatars.githubusercontent.com/u/6789012?v=4",
-    content: "The platform's ability to handle complex trading strategies while maintaining simplicity in its interface is remarkable. It's been invaluable for our portfolio management."
+    content: "At times, it is difficult for design team members to understand full-stack flow, sarthak's approach was helpful in designing industry level products."
   }
 ];
 
@@ -54,9 +54,9 @@ const TestimonialsSection = () => {
           transition={{ duration: 0.8, ease: "easeOut" }}
           className="text-center mb-16"
         >
-          <h2 className="text-5xl font-normal mb-4">Trusted by Traders</h2>
+          <h2 className="text-5xl font-normal mb-4">Reviews from colleagues</h2>
           <p className="text-muted-foreground text-lg">
-            Join thousands of satisfied traders on CryptoTrade
+           Following are some reviews from my colleagues in past organizations about what it was like working with me.
           </p>
         </motion.div>
 

@@ -24,7 +24,7 @@ const Footer = () => {
                   </a>
                 </Button>
                 <Button variant="ghost" size="icon" asChild>
-                  <a href="mailto:sarthakt556@gmail.com">
+                  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=sarthakt556@gmail.com" target="blank">
                     <Mail className="w-4 h-4" />
                   </a>
                 </Button>

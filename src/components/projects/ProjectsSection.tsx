@@ -52,7 +52,7 @@ const projects = [
 
 export const ProjectsSection = () => {
   return (
-    <section className="container px-4 py-24">
+    <section className="container px-4 py-16">
       <div className="max-w-2xl mb-16">
         <h2 className="text-5xl md:text-6xl font-normal mb-6 tracking-tight text-left">
           Featured
@@ -194,7 +194,7 @@ export const ProjectsSection = () => {
           Want to see more of my work? Check out my GitHub profile for additional projects and contributions.
         </p>
         <Button size="lg" className="button-gradient" asChild>
-          <a href="https://github.com/sarthakAlle" target="_blank" rel="noopener noreferrer">
+          <a href="https://github.com/sarthakNative" target="_blank" rel="noopener noreferrer">
             <Github className="w-5 h-5 mr-2" />
             View All Projects on GitHub
           </a>
