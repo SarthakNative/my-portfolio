@@ -35,7 +35,7 @@ const skills = [
   {
     category: "Programming",
     icon: Code2,
-    skills: ["JavaScript", "TypeScript", "Python", "GoLang"],
+    skills: ["JavaScript", "TypeScript", "C++", "GoLang"],
     color: "from-indigo-500 to-blue-500"
   }
 ];
